@@ -355,6 +355,7 @@ Happy Coding! 🚀
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0203-remove-linked-list-elements](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0203-remove-linked-list-elements) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Bit Manipulation
 |  |
@@ -513,6 +514,7 @@ Happy Coding! 🚀
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0203-remove-linked-list-elements) |
 | [0486-predict-the-winner](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/3483-unique-3-digit-even-numbers) |
 ## Game Theory
