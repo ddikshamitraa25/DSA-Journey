@@ -106,6 +106,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0036-valid-sudoku](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0063-unique-paths-ii) |
@@ -179,6 +180,7 @@ Happy Coding! 🚀
 | ------- |
 | [0001-two-sum](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0139-word-break) |
@@ -207,6 +209,7 @@ Happy Coding! 🚀
 | [0020-valid-parentheses](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0097-interleaving-string) |
@@ -501,6 +504,7 @@ Happy Coding! 🚀
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
