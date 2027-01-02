@@ -257,6 +257,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -275,6 +276,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0100-same-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0130-surrounded-regions) |
@@ -291,6 +293,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -333,6 +336,7 @@ Happy Coding! 🚀
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0127-word-ladder](https://github.com/ddikshamitraa25/DSA-Journey/tree/master/0127-word-ladder) |
